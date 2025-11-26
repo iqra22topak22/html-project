@@ -1,0 +1,94 @@
+/* For tablets: */
+@media screen and (max-width: 1024px) {
+    nav ul a {
+        margin-inline: 15px;
+    }
+    .main {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .mainText {
+        margin-top: 20px;
+    }
+    .main img {
+        margin-right: 0;
+        width: 80%;
+    }
+    .card {
+        flex-wrap: wrap;
+    }
+    .card .trend {
+        margin-bottom: 20px;
+    }
+    .blog {
+        flex-wrap: wrap;
+    }
+    .blogCard {
+        margin-bottom: 20px;
+    }
+    .customer {
+        flex-wrap: wrap;
+    }
+    .customer .review {
+        margin-bottom: 20px;
+    }
+    .contactpage {
+        width: 80%;
+        margin: 0 auto !important; /* Center the contact page */
+    }
+}
+
+/* For mobile phones: */
+@media screen and (max-width: 768px) {
+    nav ul {
+        display: none; /* Hide the navigation links */
+    }
+    nav .logo {
+        margin-left: 10px;
+    }
+    .mainText h1 {
+        font-size: 36px;
+    }
+    .mainText h2 {
+        font-size: 28px;
+    }
+    .card .trend {
+        width: 90%;
+    }
+    .blogCard {
+        width: 90%;
+    }
+    .customer .review {
+        width: 90%;
+    }
+    .contactpage {
+        width: 90% !important;
+        margin: 0 auto !important; /* Center the contact page */
+        padding: 20px;
+        box-sizing: border-box;
+    }
+    .contactpage input {
+        width: 90%;
+    }
+    .footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .footer .text {
+        margin-bottom: 20px; /* Add some space between stacked footer items */
+    }
+}
+
+/* For smaller screens */
+@media screen and (max-width: 480px) {
+    .contactpage {
+        width: 95% !important;
+        margin: 0 auto !important;
+        padding: 15px;
+    }
+    .contactpage input {
+        width: 95%;
+    }
+}
